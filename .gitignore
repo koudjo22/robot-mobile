@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+log/
+*.tmp
+*.bak
+
+# ROS / Catkin
+devel/
+build/
+install/
+.catkin_tools/
+.catkin_workspace
+*.bag
+*.bag.active
+
+# Generated reports / outputs
+camera_reports/
+reports/
+output/
+exports/
+tmp/
+temp/
+
+# Runtime captures
+**/captured_images/
+**/detections/
+**/snapshots/
+
+# YOLO / weights / runs
+*.pt
+*.onnx
+*.engine
+weights/
+runs/
+yolo_runs/
+
+# Env / secrets
+.env
+.env.*
+*.secret
+secrets.yaml
+secrets.yml
+config.local.yaml
+config.local.yml
